@@ -42,25 +42,27 @@ function sbek_render_translation_meta_box( WP_Post $post ): void {
 	$own_lang  = sbek_post_language( $post->ID ) ?: SBEK_DEFAULT_LANGUAGE;
 	$others    = array_diff( array_keys( sbek_languages() ), array( $own_lang ) );
 
-	// Recent posts in the other language(s), plus the current link.
-	$candidates = get_posts(
+	// Recent posts in the other language(s) that the user can edit, plus the current link.
+	$candidates = sbek_translation_candidates(
 		array(
-			'post_type'          => $post->post_type,
-			'post_status'        => array( 'publish', 'draft', 'pending', 'future', 'private' ),
-			'posts_per_page'     => 100,
-			'post__not_in'       => array( $post->ID ), // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in
-			'no_found_rows'      => true,
-			'sbek_all_languages' => true,
-			'tax_query'          => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
+			'post_type'      => $post->post_type,
+			'posts_per_page' => 100,
+			'post__not_in'   => array( $post->ID ), // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in
+			'tax_query'      => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
 				sbek_language_tax_clause( $others ),
 			),
 		)
 	);
 
+	// Linked to a post this user cannot edit: keep the link (saving leaves it
+	// untouched) without revealing that post's title.
+	$linked_hidden = false;
 	if ( $linked_id && ! in_array( $linked_id, wp_list_pluck( $candidates, 'ID' ), true ) ) {
 		$linked = get_post( $linked_id );
-		if ( $linked ) {
+		if ( $linked && current_user_can( 'edit_post', $linked_id ) ) {
 			array_unshift( $candidates, $linked );
+		} elseif ( $linked ) {
+			$linked_hidden = true;
 		}
 	}
 	?>
@@ -68,6 +70,9 @@ function sbek_render_translation_meta_box( WP_Post $post ): void {
 		<label for="sbek_translation_id" class="screen-reader-text"><?php esc_html_e( 'Translated version', 'sbek-companion' ); ?></label>
 		<select id="sbek_translation_id" name="sbek_translation_id" class="widefat">
 			<option value="0"><?php esc_html_e( '— Not translated —', 'sbek-companion' ); ?></option>
+			<?php if ( $linked_hidden ) : ?>
+				<option value="<?php echo esc_attr( (string) $linked_id ); ?>" selected><?php esc_html_e( '— Linked to a post you cannot edit —', 'sbek-companion' ); ?></option>
+			<?php endif; ?>
 			<?php foreach ( $candidates as $candidate ) : ?>
 				<option value="<?php echo esc_attr( (string) $candidate->ID ); ?>" <?php selected( $linked_id, $candidate->ID ); ?>>
 					<?php echo esc_html( sprintf( '[%s] %s (#%d)', strtoupper( sbek_post_language( $candidate->ID ) ?: '?' ), get_the_title( $candidate ) ?: __( '(no title)', 'sbek-companion' ), $candidate->ID ) ); ?>
@@ -108,6 +113,43 @@ function sbek_render_translation_meta_box( WP_Post $post ): void {
 }
 
 /**
+ * Posts that may be offered as a translation: only those the current user can
+ * edit (the same check the save handler applies), so the meta box and its
+ * search never reveal other authors' private or draft titles.
+ *
+ * @param array $args get_posts() arguments (post_type, tax_query, paging…).
+ * @return WP_Post[]
+ */
+function sbek_translation_candidates( array $args ): array {
+	$type_object = get_post_type_object( $args['post_type'] );
+	if ( ! $type_object ) {
+		return array();
+	}
+
+	$args = array_merge(
+		array(
+			'post_status'        => array( 'publish', 'draft', 'pending', 'future', 'private' ),
+			'no_found_rows'      => true,
+			'sbek_all_languages' => true,
+		),
+		$args
+	);
+
+	// Users who cannot edit others' posts (Contributors, Authors) only ever see
+	// their own, so the page of results isn't spent on posts filtered out below.
+	if ( ! current_user_can( $type_object->cap->edit_others_posts ) ) {
+		$args['author'] = get_current_user_id();
+	}
+
+	return array_values(
+		array_filter(
+			get_posts( $args ),
+			static fn( WP_Post $item ): bool => current_user_can( 'edit_post', $item->ID )
+		)
+	);
+}
+
+/**
  * Admin-ajax: posts in the other language(s) whose title matches a search.
  */
 function sbek_ajax_translation_search(): void {
@@ -123,17 +165,14 @@ function sbek_ajax_translation_search(): void {
 
 	$own_lang = sbek_post_language( $post_id ) ?: SBEK_DEFAULT_LANGUAGE;
 	$others   = array_values( array_diff( array_keys( sbek_languages() ), array( $own_lang ) ) );
-	$found    = get_posts(
+	$found    = sbek_translation_candidates(
 		array(
-			'post_type'          => $post->post_type,
-			'post_status'        => array( 'publish', 'draft', 'pending', 'future', 'private' ),
-			's'                  => $term,
-			'search_columns'     => array( 'post_title' ),
-			'posts_per_page'     => 20,
-			'post__not_in'       => array( $post_id ), // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in
-			'no_found_rows'      => true,
-			'sbek_all_languages' => true,
-			'tax_query'          => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
+			'post_type'      => $post->post_type,
+			's'              => $term,
+			'search_columns' => array( 'post_title' ),
+			'posts_per_page' => 20,
+			'post__not_in'   => array( $post_id ), // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in
+			'tax_query'      => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
 				sbek_language_tax_clause( $others ),
 			),
 		)

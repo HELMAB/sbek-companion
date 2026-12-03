@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Sbek Companion 1.0.0\n"
+"Project-Id-Version: Sbek Companion 1.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sbek-companion\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-07T14:21:36+00:00\n"
+"POT-Creation-Date: 2026-12-03T01:18:35+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: sbek-companion\n"
@@ -121,15 +121,15 @@ msgstr ""
 msgid "Password"
 msgstr ""
 
-#: includes/admin/login.php:179
+#: includes/admin/login.php:201
 msgid "Welcome back! Sign in to manage the newsroom."
 msgstr ""
 
-#: includes/admin/login.php:197
+#: includes/admin/login.php:219
 msgid "Fast, trusted news."
 msgstr ""
 
-#: includes/admin/login.php:198
+#: includes/admin/login.php:220
 msgid "Write, edit and publish stories for your readers."
 msgstr ""
 
@@ -422,7 +422,7 @@ msgid "%1$s must look like %2$s."
 msgstr ""
 
 #: includes/admin/tools.php:25
-#: includes/admin/translation.php:209
+#: includes/admin/translation.php:240
 #: includes/frontend/newsletter.php:419
 msgid "You do not have permission to do this."
 msgstr ""
@@ -523,66 +523,70 @@ msgstr ""
 msgid "Translation"
 msgstr ""
 
-#: includes/admin/translation.php:72
+#: includes/admin/translation.php:70
 msgid "Translated version"
 msgstr ""
 
-#: includes/admin/translation.php:74
+#: includes/admin/translation.php:72
 msgid "— Not translated —"
 msgstr ""
 
-#: includes/admin/translation.php:77
-#: includes/admin/translation.php:154
+#: includes/admin/translation.php:74
+msgid "— Linked to a post you cannot edit —"
+msgstr ""
+
+#: includes/admin/translation.php:78
+#: includes/admin/translation.php:185
 msgid "(no title)"
 msgstr ""
 
-#: includes/admin/translation.php:83
+#: includes/admin/translation.php:84
 msgid "Search for an older post"
 msgstr ""
 
-#: includes/admin/translation.php:84
+#: includes/admin/translation.php:85
 msgid "Search older posts by title…"
 msgstr ""
 
-#: includes/admin/translation.php:88
+#: includes/admin/translation.php:89
 msgid "No matching posts."
 msgstr ""
 
-#: includes/admin/translation.php:89
+#: includes/admin/translation.php:90
 msgid "Matches were added to the list above."
 msgstr ""
 
-#: includes/admin/translation.php:90
+#: includes/admin/translation.php:91
 msgid "The matching posts are already in the list above."
 msgstr ""
 
-#: includes/admin/translation.php:94
+#: includes/admin/translation.php:95
 msgid "Pick the same story in the other language. The list shows the 100 most recent; search to find older ones. The link is saved on both posts."
 msgstr ""
 
 #. translators: %s: language name, e.g. "English".
-#: includes/admin/translation.php:104
+#: includes/admin/translation.php:105
 #, php-format
 msgid "Create the %s version"
 msgstr ""
 
-#: includes/admin/translation.php:108
+#: includes/admin/translation.php:109
 msgid "Copies this post into a linked draft (title, text, image, categories, tags and news details) for you to translate. Save your changes here first."
 msgstr ""
 
-#: includes/admin/translation.php:213
+#: includes/admin/translation.php:244
 msgid "This post is already in that language."
 msgstr ""
 
-#: includes/admin/translation.php:288
+#: includes/admin/translation.php:319
 msgid "Filter by language"
 msgstr ""
 
-#: includes/admin/translation.php:290
+#: includes/admin/translation.php:321
 msgid "All languages"
 msgstr ""
 
-#: includes/admin/translation.php:294
+#: includes/admin/translation.php:325
 msgid "No language"
 msgstr ""
 
@@ -791,24 +795,24 @@ msgid "Status"
 msgstr ""
 
 #: includes/frontend/newsletter.php:494
-#: includes/i18n.php:289
-#: includes/i18n.php:731
+#: includes/i18n.php:285
+#: includes/i18n.php:752
 msgid "Language"
 msgstr ""
 
-#: includes/i18n.php:288
-#: includes/i18n.php:290
+#: includes/i18n.php:284
+#: includes/i18n.php:286
 msgid "Languages"
 msgstr ""
 
 #. translators: %s: language name, e.g. "English".
-#: includes/i18n.php:700
+#: includes/i18n.php:721
 #, php-format
 msgid "Primary menu (%s)"
 msgstr ""
 
 #. translators: %s: language name, e.g. "English".
-#: includes/i18n.php:702
+#: includes/i18n.php:723
 #, php-format
 msgid "Footer links (%s)"
 msgstr ""

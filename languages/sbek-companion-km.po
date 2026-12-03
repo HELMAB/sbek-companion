@@ -2,14 +2,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sbek Companion 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sbek-companion\n"
-"POT-Creation-Date: 2026-11-07T14:21:36+00:00\n"
-"PO-Revision-Date: 2026-11-02T03:32:41+00:00\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Khmer\n"
-"Language: km\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-07T14:21:36+00:00\n"
+"PO-Revision-Date: 2026-11-02T03:32:41+00:00\n"
+"Language: km\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: sbek-companion\n"
@@ -26,16 +26,8 @@ msgstr ""
 
 #. Description of the plugin
 #: sbek-companion.php
-msgid ""
-"The non-design features of the Sbek news theme: Khmer / English URLs and "
-"linked translations, news fields (video, source, sponsored, breaking, "
-"trending), share buttons, double opt-in newsletter, SEO tags, analytics, "
-"login branding and lockout, query caching and demo content."
-msgstr ""
-"មុខងារក្រៅពីរចនាបថរបស់ស្បែកព័ត៌មាន Sbek៖ URL ខ្មែរ / អង់គ្លេស និងអត្ថបទបកប្រែដែលភ្ជាប់គ្នា "
-"វាលព័ត៌មាន (វីដេអូ ប្រភព ឧបត្ថម្ភ ព័ត៌មានទាន់ហេតុការណ៍ ពេញនិយម) ប៊ូតុងចែករំលែក "
-"ព្រឹត្តិបត្រព័ត៌មានដែលត្រូវបញ្ជាក់ពីរដង ស្លាក SEO ការវិភាគ ការរចនាទំព័រចូល និងការចាក់សោពេលចូលខុស "
-"ឃ្លាំងសម្ងាត់សំណួរ និងមាតិកាគំរូ។"
+msgid "The non-design features of the Sbek news theme: Khmer / English URLs and linked translations, news fields (video, source, sponsored, breaking, trending), share buttons, double opt-in newsletter, SEO tags, analytics, login branding and lockout, query caching and demo content."
+msgstr "មុខងារក្រៅពីរចនាបថរបស់ស្បែកព័ត៌មាន Sbek៖ URL ខ្មែរ / អង់គ្លេស និងអត្ថបទបកប្រែដែលភ្ជាប់គ្នា វាលព័ត៌មាន (វីដេអូ ប្រភព ឧបត្ថម្ភ ព័ត៌មានទាន់ហេតុការណ៍ ពេញនិយម) ប៊ូតុងចែករំលែក ព្រឹត្តិបត្រព័ត៌មានដែលត្រូវបញ្ជាក់ពីរដង ស្លាក SEO ការវិភាគ ការរចនាទំព័រចូល និងការចាក់សោពេលចូលខុស ឃ្លាំងសម្ងាត់សំណួរ និងមាតិកាគំរូ។"
 
 #. Author of the plugin
 #: sbek-companion.php
@@ -100,12 +92,8 @@ msgid "Theme Setup"
 msgstr "ការរៀបចំស្បែក"
 
 #: includes/admin/dashboard-widget.php:145
-msgid ""
-"Finish setting up your site. These details power your header, homepage, SEO "
-"tags, structured data and footer. Click an item to go straight to it."
-msgstr ""
-"បញ្ចប់ការរៀបចំគេហទំព័ររបស់អ្នក។ ព័ត៌មានទាំងនេះប្រើសម្រាប់ផ្នែកខាងលើ ទំព័រដើម ស្លាក SEO "
-"ទិន្នន័យរចនាសម្ព័ន្ធ និងបាតទំព័រ។ ចុចលើធាតុណាមួយ ដើម្បីទៅកែវាភ្លាមៗ។"
+msgid "Finish setting up your site. These details power your header, homepage, SEO tags, structured data and footer. Click an item to go straight to it."
+msgstr "បញ្ចប់ការរៀបចំគេហទំព័ររបស់អ្នក។ ព័ត៌មានទាំងនេះប្រើសម្រាប់ផ្នែកខាងលើ ទំព័រដើម ស្លាក SEO ទិន្នន័យរចនាសម្ព័ន្ធ និងបាតទំព័រ។ ចុចលើធាតុណាមួយ ដើម្បីទៅកែវាភ្លាមៗ។"
 
 #. translators: 1: completed count, 2: total count.
 #: includes/admin/dashboard-widget.php:155
@@ -133,15 +121,15 @@ msgstr "ឈ្មោះអ្នកប្រើ ឬអ៊ីមែល"
 msgid "Password"
 msgstr "ពាក្យសម្ងាត់"
 
-#: includes/admin/login.php:179
+#: includes/admin/login.php:201
 msgid "Welcome back! Sign in to manage the newsroom."
 msgstr "សូមស្វាគមន៍! ចូលគណនីដើម្បីគ្រប់គ្រងបន្ទប់ព័ត៌មាន។"
 
-#: includes/admin/login.php:197
+#: includes/admin/login.php:219
 msgid "Fast, trusted news."
 msgstr "ព័ត៌មានរហ័ស និងទុកចិត្តបាន។"
 
-#: includes/admin/login.php:198
+#: includes/admin/login.php:220
 msgid "Write, edit and publish stories for your readers."
 msgstr "សរសេរ កែសម្រួល និងចុះផ្សាយអត្ថបទសម្រាប់អ្នកអាន។"
 
@@ -162,20 +150,12 @@ msgid "Video URL"
 msgstr "តំណវីដេអូ"
 
 #: includes/admin/post-meta.php:86
-msgid ""
-"Embedded above the article. Saving a URL also sets the post format to "
-"\"Video\", which lists the post in the homepage video block."
-msgstr ""
-"បង្កប់នៅខាងលើអត្ថបទ។ ការរក្សាទុក URL ក៏កំណត់ទម្រង់អត្ថបទជា \"វីដេអូ\" ដែរ "
-"ដូច្នេះអត្ថបទនឹងបង្ហាញក្នុងប្លុកវីដេអូនៃទំព័រដើម។"
+msgid "Embedded above the article. Saving a URL also sets the post format to \"Video\", which lists the post in the homepage video block."
+msgstr "បង្កប់នៅខាងលើអត្ថបទ។ ការរក្សាទុក URL ក៏កំណត់ទម្រង់អត្ថបទជា \"វីដេអូ\" ដែរ ដូច្នេះអត្ថបទនឹងបង្ហាញក្នុងប្លុកវីដេអូនៃទំព័រដើម។"
 
 #: includes/admin/post-meta.php:88
-msgid ""
-"This post is in the Video format but has no video: add a URL here or a video/"
-"embed block to the content. Its cards show a play icon."
-msgstr ""
-"អត្ថបទនេះស្ថិតក្នុងទម្រង់វីដេអូ ប៉ុន្តែគ្មានវីដេអូទេ៖ សូមបញ្ចូល URL នៅទីនេះ ឬបន្ថែមប្លុកវីដេអូ/"
-"បង្កប់ក្នុងខ្លឹមសារ។ កាតរបស់វាបង្ហាញរូបប៊ូតុងចាក់។"
+msgid "This post is in the Video format but has no video: add a URL here or a video/embed block to the content. Its cards show a play icon."
+msgstr "អត្ថបទនេះស្ថិតក្នុងទម្រង់វីដេអូ ប៉ុន្តែគ្មានវីដេអូទេ៖ សូមបញ្ចូល URL នៅទីនេះ ឬបន្ថែមប្លុកវីដេអូ/បង្កប់ក្នុងខ្លឹមសារ។ កាតរបស់វាបង្ហាញរូបប៊ូតុងចាក់។"
 
 #: includes/admin/post-meta.php:92
 msgid "Source"
@@ -217,9 +197,7 @@ msgid "Sharing"
 msgstr "ការចែករំលែក"
 
 #: includes/admin/settings-panels.php:53
-msgid ""
-"The image used when a page without its own picture is shared on social "
-"networks."
+msgid "The image used when a page without its own picture is shared on social networks."
 msgstr "រូបភាពដែលប្រើនៅពេលចែករំលែកទំព័រដែលគ្មានរូបភាពផ្ទាល់ខ្លួនលើបណ្តាញសង្គម។"
 
 #: includes/admin/settings-panels.php:57
@@ -239,12 +217,8 @@ msgid "Location for search engines"
 msgstr "ទីតាំងសម្រាប់ម៉ាស៊ីនស្វែងរក"
 
 #: includes/admin/settings-panels.php:71
-msgid ""
-"Not shown to visitors: the coordinates tell search engines where your "
-"newsroom is (structured data)."
-msgstr ""
-"មិនបង្ហាញដល់អ្នកទស្សនាទេ៖ កូអរដោនេប្រាប់ម៉ាស៊ីនស្វែងរកពីទីតាំងបន្ទប់ព័ត៌មានរបស់អ្នក "
-"(ទិន្នន័យរចនាសម្ព័ន្ធ)។"
+msgid "Not shown to visitors: the coordinates tell search engines where your newsroom is (structured data)."
+msgstr "មិនបង្ហាញដល់អ្នកទស្សនាទេ៖ កូអរដោនេប្រាប់ម៉ាស៊ីនស្វែងរកពីទីតាំងបន្ទប់ព័ត៌មានរបស់អ្នក (ទិន្នន័យរចនាសម្ព័ន្ធ)។"
 
 #: includes/admin/settings-panels.php:77
 msgid "Latitude"
@@ -254,7 +228,8 @@ msgstr "រយៈទទឹង"
 msgid "Longitude"
 msgstr "រយៈបណ្ដោយ"
 
-#: includes/admin/settings-panels.php:105 templates/newsletter-form.php:13
+#: includes/admin/settings-panels.php:105
+#: templates/newsletter-form.php:13
 msgid "Newsletter"
 msgstr "ព្រឹត្តិបត្រព័ត៌មាន"
 
@@ -267,14 +242,8 @@ msgid "Newsletter signup"
 msgstr "ការចុះឈ្មោះទទួលព្រឹត្តិបត្រព័ត៌មាន"
 
 #: includes/admin/settings-panels.php:106
-msgid ""
-"Addresses are stored on this site, under Subscribers, and count only after "
-"the visitor clicks the link in the confirmation email (double opt-in). Your "
-"site must be able to send email."
-msgstr ""
-"អាសយដ្ឋានត្រូវបានរក្សាទុកលើគេហទំព័រនេះ ក្រោម អ្នកជាវ "
-"ហើយរាប់បានតែបន្ទាប់ពីអ្នកទស្សនាចុចតំណក្នុងអ៊ីមែលបញ្ជាក់ (បញ្ជាក់ពីរដង)។ "
-"គេហទំព័ររបស់អ្នកត្រូវតែអាចផ្ញើអ៊ីមែលបាន។"
+msgid "Addresses are stored on this site, under Subscribers, and count only after the visitor clicks the link in the confirmation email (double opt-in). Your site must be able to send email."
+msgstr "អាសយដ្ឋានត្រូវបានរក្សាទុកលើគេហទំព័រនេះ ក្រោម អ្នកជាវ ហើយរាប់បានតែបន្ទាប់ពីអ្នកទស្សនាចុចតំណក្នុងអ៊ីមែលបញ្ជាក់ (បញ្ជាក់ពីរដង)។ គេហទំព័ររបស់អ្នកត្រូវតែអាចផ្ញើអ៊ីមែលបាន។"
 
 #. translators: %s: number of subscribers.
 #: includes/admin/settings-panels.php:112
@@ -294,7 +263,8 @@ msgstr[0] "%s កំពុងរង់ចាំការបញ្ជាក់"
 msgid "View subscribers"
 msgstr "មើលអ្នកជាវ"
 
-#: includes/admin/settings-panels.php:126 includes/frontend/newsletter.php:478
+#: includes/admin/settings-panels.php:126
+#: includes/frontend/newsletter.php:478
 msgid "Export CSV"
 msgstr "នាំចេញជា CSV"
 
@@ -319,11 +289,8 @@ msgid "Footer in English"
 msgstr "បាតទំព័រជាភាសាអង់គ្លេស"
 
 #: includes/admin/settings-panels.php:153
-msgid ""
-"English versions of the About text, the address and the copyright line (you "
-"can use {year} and {site})."
-msgstr ""
-"កំណែភាសាអង់គ្លេសនៃអត្ថបទអំពីយើង អាសយដ្ឋាន និងបន្ទាត់រក្សាសិទ្ធិ (អាចប្រើ {year} និង {site})។"
+msgid "English versions of the About text, the address and the copyright line (you can use {year} and {site})."
+msgstr "កំណែភាសាអង់គ្លេសនៃអត្ថបទអំពីយើង អាសយដ្ឋាន និងបន្ទាត់រក្សាសិទ្ធិ (អាចប្រើ {year} និង {site})។"
 
 #: includes/admin/settings-panels.php:157
 msgid "Description (English)"
@@ -342,13 +309,8 @@ msgid "Category names in English"
 msgstr "ឈ្មោះប្រភេទជាភាសាអង់គ្លេស"
 
 #: includes/admin/settings-panels.php:174
-msgid ""
-"Shown in menus, badges and archive titles on English pages. Leave empty to "
-"use the Khmer name. Tags and descriptions are edited on each term's own "
-"screen."
-msgstr ""
-"បង្ហាញក្នុងម៉ឺនុយ ស្លាក និងចំណងជើងបណ្ណសារលើទំព័រភាសាអង់គ្លេស។ ទុកទទេ ដើម្បីប្រើឈ្មោះខ្មែរ។ ស្លាក "
-"និងការពិពណ៌នាត្រូវកែនៅលើអេក្រង់របស់វានីមួយៗ។"
+msgid "Shown in menus, badges and archive titles on English pages. Leave empty to use the Khmer name. Tags and descriptions are edited on each term's own screen."
+msgstr "បង្ហាញក្នុងម៉ឺនុយ ស្លាក និងចំណងជើងបណ្ណសារលើទំព័រភាសាអង់គ្លេស។ ទុកទទេ ដើម្បីប្រើឈ្មោះខ្មែរ។ ស្លាក និងការពិពណ៌នាត្រូវកែនៅលើអេក្រង់របស់វានីមួយៗ។"
 
 #: includes/admin/settings-panels.php:181
 msgid "Category"
@@ -373,13 +335,8 @@ msgid "Analytics"
 msgstr "ការវិភាគ"
 
 #: includes/admin/settings-panels.php:216
-msgid ""
-"Nothing is tracked until you enter an ID here. Google Analytics 4 loads only "
-"when no Tag Manager container is set. Mention the tracking in your privacy "
-"policy."
-msgstr ""
-"គ្មានការតាមដានទេ រហូតដល់អ្នកបញ្ចូល ID នៅទីនេះ។ Google Analytics 4 ផ្ទុកតែនៅពេលគ្មាន "
-"Tag Manager ប៉ុណ្ណោះ។ សូមរៀបរាប់ពីការតាមដាននេះក្នុងគោលការណ៍ភាពឯកជនរបស់អ្នក។"
+msgid "Nothing is tracked until you enter an ID here. Google Analytics 4 loads only when no Tag Manager container is set. Mention the tracking in your privacy policy."
+msgstr "គ្មានការតាមដានទេ រហូតដល់អ្នកបញ្ចូល ID នៅទីនេះ។ Google Analytics 4 ផ្ទុកតែនៅពេលគ្មាន Tag Manager ប៉ុណ្ណោះ។ សូមរៀបរាប់ពីការតាមដាននេះក្នុងគោលការណ៍ភាពឯកជនរបស់អ្នក។"
 
 #: includes/admin/settings-panels.php:222
 #: includes/admin/settings-panels.php:360
@@ -396,21 +353,15 @@ msgid "Google Tag Manager ID"
 msgstr "លេខសម្គាល់ Google Tag Manager"
 
 #: includes/admin/settings-panels.php:238
-msgid ""
-"Starts with GTM-. When set, the GA4 ID above is ignored — add GA4 inside Tag "
-"Manager instead."
-msgstr ""
-"ចាប់ផ្ដើមដោយ GTM-។ នៅពេលកំណត់ លេខសម្គាល់ GA4 ខាងលើនឹងមិនត្រូវប្រើទេ — សូមបន្ថែម GA4 នៅក្នុង "
-"Tag Manager ជំនួសវិញ។"
+msgid "Starts with GTM-. When set, the GA4 ID above is ignored — add GA4 inside Tag Manager instead."
+msgstr "ចាប់ផ្ដើមដោយ GTM-។ នៅពេលកំណត់ លេខសម្គាល់ GA4 ខាងលើនឹងមិនត្រូវប្រើទេ — សូមបន្ថែម GA4 នៅក្នុង Tag Manager ជំនួសវិញ។"
 
 #: includes/admin/settings-panels.php:259
 msgid "Login lockout"
 msgstr ""
 
 #: includes/admin/settings-panels.php:260
-msgid ""
-"Block an IP address for 15 minutes after 5 failed logins. A one-way hash of "
-"the address is kept for that time."
+msgid "Block an IP address for 15 minutes after 5 failed logins. A one-way hash of the address is kept for that time."
 msgstr ""
 
 #: includes/admin/settings-panels.php:263
@@ -418,10 +369,7 @@ msgid "Security headers"
 msgstr ""
 
 #: includes/admin/settings-panels.php:264
-msgid ""
-"Send the X-Content-Type-Options, X-Frame-Options, Referrer-Policy and "
-"Permissions-Policy headers. Other sites can then no longer show your pages "
-"in a frame."
+msgid "Send the X-Content-Type-Options, X-Frame-Options, Referrer-Policy and Permissions-Policy headers. Other sites can then no longer show your pages in a frame."
 msgstr ""
 
 #: includes/admin/settings-panels.php:267
@@ -429,9 +377,7 @@ msgid "Turn off XML-RPC"
 msgstr ""
 
 #: includes/admin/settings-panels.php:268
-msgid ""
-"XML-RPC is a common brute-force target. Keep it on if you use the WordPress "
-"mobile app, Jetpack or a remote publishing tool."
+msgid "XML-RPC is a common brute-force target. Keep it on if you use the WordPress mobile app, Jetpack or a remote publishing tool."
 msgstr ""
 
 #: includes/admin/settings-panels.php:271
@@ -439,9 +385,7 @@ msgid "Turn off the file editors"
 msgstr ""
 
 #: includes/admin/settings-panels.php:272
-msgid ""
-"Remove the theme and plugin file editors from wp-admin, so a stolen admin "
-"login cannot change the site's PHP code."
+msgid "Remove the theme and plugin file editors from wp-admin, so a stolen admin login cannot change the site's PHP code."
 msgstr ""
 
 #: includes/admin/settings-panels.php:275
@@ -449,10 +393,7 @@ msgid "Hide the user list from visitors"
 msgstr ""
 
 #: includes/admin/settings-panels.php:276
-msgid ""
-"Remove the REST API users endpoint for visitors who are not logged in, so "
-"author logins cannot be listed. Keep it off if an app or headless front end "
-"reads author data."
+msgid "Remove the REST API users endpoint for visitors who are not logged in, so author logins cannot be listed. Keep it off if an app or headless front end reads author data."
 msgstr ""
 
 #: includes/admin/settings-panels.php:280
@@ -460,9 +401,7 @@ msgid "Hardening"
 msgstr ""
 
 #: includes/admin/settings-panels.php:280
-msgid ""
-"Optional protections for the whole site. Only the login lockout is on by "
-"default; turn the others on if nothing you use depends on what they block."
+msgid "Optional protections for the whole site. Only the login lockout is on by default; turn the others on if nothing you use depends on what they block."
 msgstr ""
 
 #: includes/admin/settings-panels.php:354
@@ -479,7 +418,8 @@ msgstr "រយៈបណ្ដោយត្រូវតែជាលេខចន្
 msgid "%1$s must look like %2$s."
 msgstr "%1$s ត្រូវមានទម្រង់ដូច %2$s។"
 
-#: includes/admin/tools.php:25 includes/admin/translation.php:209
+#: includes/admin/tools.php:25
+#: includes/admin/translation.php:240
 #: includes/frontend/newsletter.php:419
 msgid "You do not have permission to do this."
 msgstr "អ្នកមិនមានសិទ្ធិធ្វើសកម្មភាពនេះទេ។"
@@ -501,22 +441,13 @@ msgid "Demo content"
 msgstr "មាតិកាគំរូ"
 
 #: includes/admin/tools.php:85
-msgid ""
-"Sample categories, about 140 Khmer and English posts with images, pages, "
-"menus and ad placeholders — handy for previewing the theme. Removing deletes "
-"only what the import created; your own content and Sbek Theme values are "
-"kept."
-msgstr ""
-"ប្រភេទគំរូ អត្ថបទខ្មែរ និងអង់គ្លេសប្រហែល ១៤០ ព្រមទាំងរូបភាព ទំព័រ ម៉ឺនុយ និងកន្លែងពាណិជ្ជកម្មគំរូ — "
-"ងាយស្រួលសម្រាប់មើលស្បែកជាមុន។ ការលុបនឹងលុបតែអ្វីដែលការនាំចូលបានបង្កើតប៉ុណ្ណោះ មាតិកាផ្ទាល់ខ្លួន "
-"និងការកំណត់ Sbek Theme របស់អ្នកនៅដដែល។"
+msgid "Sample categories, about 140 Khmer and English posts with images, pages, menus and ad placeholders — handy for previewing the theme. Removing deletes only what the import created; your own content and Sbek Theme values are kept."
+msgstr "ប្រភេទគំរូ អត្ថបទខ្មែរ និងអង់គ្លេសប្រហែល ១៤០ ព្រមទាំងរូបភាព ទំព័រ ម៉ឺនុយ និងកន្លែងពាណិជ្ជកម្មគំរូ — ងាយស្រួលសម្រាប់មើលស្បែកជាមុន។ ការលុបនឹងលុបតែអ្វីដែលការនាំចូលបានបង្កើតប៉ុណ្ណោះ មាតិកាផ្ទាល់ខ្លួន និងការកំណត់ Sbek Theme របស់អ្នកនៅដដែល។"
 
 #. translators: 1: "import" or "removal", 2: percent.
 #: includes/admin/tools.php:94
 #, php-format
-msgid ""
-"An unfinished %1$s stopped at %2$d%%. Continue it, or remove what was "
-"created so far."
+msgid "An unfinished %1$s stopped at %2$d%%. Continue it, or remove what was created so far."
 msgstr "%1$s ដែលមិនទាន់បញ្ចប់បានឈប់ត្រឹម %2$d%%។ សូមបន្ត ឬលុបអ្វីដែលបានបង្កើតរួច។"
 
 #: includes/admin/tools.php:95
@@ -536,14 +467,11 @@ msgstr "បានដំឡើង %1$s៖ អត្ថបទ និងទំព�
 #. translators: 1: posts and pages, 2: images.
 #: includes/admin/tools.php:113
 #, php-format
-msgid ""
-"An incomplete import left %1$d posts and pages and %2$d images. Remove them "
-"before importing again."
-msgstr ""
-"ការនាំចូលមិនពេញលេញបានបន្សល់អត្ថបទ និងទំព័រ %1$d និងរូបភាព %2$d។ សូមលុបវាចេញ "
-"មុននឹងនាំចូលម្ដងទៀត។"
+msgid "An incomplete import left %1$d posts and pages and %2$d images. Remove them before importing again."
+msgstr "ការនាំចូលមិនពេញលេញបានបន្សល់អត្ថបទ និងទំព័រ %1$d និងរូបភាព %2$d។ សូមលុបវាចេញ មុននឹងនាំចូលម្ដងទៀត។"
 
-#: includes/admin/tools.php:119 includes/demo/class-sbek-demo-importer.php:121
+#: includes/admin/tools.php:119
+#: includes/demo/class-sbek-demo-importer.php:121
 msgid "No demo content is installed."
 msgstr "មិនទាន់បានដំឡើងមាតិកាគំរូទេ។"
 
@@ -552,16 +480,11 @@ msgid "Also apply the demo site settings"
 msgstr "អនុវត្តការកំណត់គេហទំព័រគំរូផងដែរ"
 
 #: includes/admin/tools.php:129
-msgid ""
-"Site title, Khmer language, Phnom Penh time zone, 8 posts per page, /article/"
-"123/ links, menus, ad placeholders, privacy page, and Sbek Theme details "
-"(only fields that are still empty). These are not undone by \"Remove\"."
-msgstr ""
-"ឈ្មោះគេហទំព័រ ភាសាខ្មែរ តំបន់ម៉ោងភ្នំពេញ អត្ថបទ ៨ ក្នុងមួយទំព័រ តំណ /article/123/ ម៉ឺនុយ "
-"កន្លែងពាណិជ្ជកម្មគំរូ ទំព័រឯកជនភាព និងព័ត៌មាន Sbek Theme (តែវាលដែលនៅទទេប៉ុណ្ណោះ)។ "
-"ការទាំងនេះមិនត្រូវបានត្រឡប់វិញដោយ \"លុប\" ទេ។"
+msgid "Site title, Khmer language, Phnom Penh time zone, 8 posts per page, /article/123/ links, menus, ad placeholders, privacy page, and Sbek Theme details (only fields that are still empty). These are not undone by \"Remove\"."
+msgstr "ឈ្មោះគេហទំព័រ ភាសាខ្មែរ តំបន់ម៉ោងភ្នំពេញ អត្ថបទ ៨ ក្នុងមួយទំព័រ តំណ /article/123/ ម៉ឺនុយ កន្លែងពាណិជ្ជកម្មគំរូ ទំព័រឯកជនភាព និងព័ត៌មាន Sbek Theme (តែវាលដែលនៅទទេប៉ុណ្ណោះ)។ ការទាំងនេះមិនត្រូវបានត្រឡប់វិញដោយ \"លុប\" ទេ។"
 
-#: includes/admin/tools.php:142 includes/admin/tools.php:144
+#: includes/admin/tools.php:142
+#: includes/admin/tools.php:144
 msgid "Continue"
 msgstr "បន្ត"
 
@@ -586,8 +509,7 @@ msgid "Tools"
 msgstr "ឧបករណ៍"
 
 #: includes/admin/tools.php:199
-msgid ""
-"Something went wrong. You can continue the job or remove what was created."
+msgid "Something went wrong. You can continue the job or remove what was created."
 msgstr "មានបញ្ហាកើតឡើង។ អ្នកអាចបន្តការងារ ឬលុបអ្វីដែលបានបង្កើតរួច។"
 
 #: includes/admin/tools.php:200
@@ -598,79 +520,71 @@ msgstr "រួចរាល់! កំពុងផ្ទុកឡើងវិញ�
 msgid "Translation"
 msgstr "ការបកប្រែ"
 
-#: includes/admin/translation.php:72
+#: includes/admin/translation.php:70
 msgid "Translated version"
 msgstr "កំណែបកប្រែ"
 
-#: includes/admin/translation.php:74
+#: includes/admin/translation.php:72
 msgid "— Not translated —"
 msgstr "— មិនទាន់បកប្រែ —"
 
-#: includes/admin/translation.php:77 includes/admin/translation.php:154
+#: includes/admin/translation.php:78
+#: includes/admin/translation.php:185
 msgid "(no title)"
 msgstr "(គ្មានចំណងជើង)"
 
-#: includes/admin/translation.php:83
+#: includes/admin/translation.php:84
 msgid "Search for an older post"
 msgstr "ស្វែងរកអត្ថបទចាស់"
 
-#: includes/admin/translation.php:84
+#: includes/admin/translation.php:85
 msgid "Search older posts by title…"
 msgstr "ស្វែងរកអត្ថបទចាស់តាមចំណងជើង…"
 
-#: includes/admin/translation.php:88
+#: includes/admin/translation.php:89
 msgid "No matching posts."
 msgstr "គ្មានអត្ថបទដែលត្រូវគ្នាទេ។"
 
-#: includes/admin/translation.php:89
+#: includes/admin/translation.php:90
 msgid "Matches were added to the list above."
 msgstr "លទ្ធផលត្រូវបានបន្ថែមទៅបញ្ជីខាងលើ។"
 
-#: includes/admin/translation.php:90
+#: includes/admin/translation.php:91
 msgid "The matching posts are already in the list above."
 msgstr "អត្ថបទដែលត្រូវគ្នាមាននៅក្នុងបញ្ជីខាងលើរួចហើយ។"
 
-#: includes/admin/translation.php:94
-msgid ""
-"Pick the same story in the other language. The list shows the 100 most "
-"recent; search to find older ones. The link is saved on both posts."
-msgstr ""
-"ជ្រើសរើសអត្ថបទដដែលជាភាសាផ្សេង។ បញ្ជីបង្ហាញអត្ថបទថ្មីៗចំនួន 100 សូមស្វែងរក "
-"ដើម្បីរកអត្ថបទចាស់ជាងនេះ។ ការភ្ជាប់ត្រូវបានរក្សាទុកលើអត្ថបទទាំងពីរ។"
+#: includes/admin/translation.php:95
+msgid "Pick the same story in the other language. The list shows the 100 most recent; search to find older ones. The link is saved on both posts."
+msgstr "ជ្រើសរើសអត្ថបទដដែលជាភាសាផ្សេង។ បញ្ជីបង្ហាញអត្ថបទថ្មីៗចំនួន 100 សូមស្វែងរក ដើម្បីរកអត្ថបទចាស់ជាងនេះ។ ការភ្ជាប់ត្រូវបានរក្សាទុកលើអត្ថបទទាំងពីរ។"
 
 #. translators: %s: language name, e.g. "English".
-#: includes/admin/translation.php:104
+#: includes/admin/translation.php:105
 #, php-format
 msgid "Create the %s version"
 msgstr "បង្កើតកំណែ%s"
 
-#: includes/admin/translation.php:108
-msgid ""
-"Copies this post into a linked draft (title, text, image, categories, tags "
-"and news details) for you to translate. Save your changes here first."
-msgstr ""
-"ចម្លងអត្ថបទនេះទៅជាសេចក្ដីព្រាងដែលបានភ្ជាប់ (ចំណងជើង អត្ថបទ រូបភាព ប្រភេទ ស្លាក "
-"និងព័ត៌មានលម្អិត) សម្រាប់អ្នកបកប្រែ។ សូមរក្សាទុកការកែប្រែរបស់អ្នកនៅទីនេះជាមុនសិន។"
+#: includes/admin/translation.php:109
+msgid "Copies this post into a linked draft (title, text, image, categories, tags and news details) for you to translate. Save your changes here first."
+msgstr "ចម្លងអត្ថបទនេះទៅជាសេចក្ដីព្រាងដែលបានភ្ជាប់ (ចំណងជើង អត្ថបទ រូបភាព ប្រភេទ ស្លាក និងព័ត៌មានលម្អិត) សម្រាប់អ្នកបកប្រែ។ សូមរក្សាទុកការកែប្រែរបស់អ្នកនៅទីនេះជាមុនសិន។"
 
-#: includes/admin/translation.php:213
+#: includes/admin/translation.php:244
 msgid "This post is already in that language."
 msgstr "អត្ថបទនេះជាភាសានោះរួចហើយ។"
 
-#: includes/admin/translation.php:288
+#: includes/admin/translation.php:319
 msgid "Filter by language"
 msgstr "ត្រងតាមភាសា"
 
-#: includes/admin/translation.php:290
+#: includes/admin/translation.php:321
 msgid "All languages"
 msgstr "គ្រប់ភាសា"
 
-#: includes/admin/translation.php:294
+#: includes/admin/translation.php:325
 msgid "No language"
 msgstr "គ្មានភាសា"
 
 #: includes/demo/class-sbek-demo-importer.php:77
-msgid ""
-"Another demo-content job is still in progress. Continue or remove it first."
+msgid "Another demo-content job is still in progress. Continue or remove it first."
 msgstr "ការងារមាតិកាគំរូមួយទៀតកំពុងដំណើរការ។ សូមបន្ត ឬលុបវាជាមុនសិន។"
 
 #: includes/demo/class-sbek-demo-importer.php:82
@@ -737,17 +651,12 @@ msgid "Deleted images %1$d of %2$d."
 msgstr "បានលុបរូបភាព %1$d ក្នុងចំណោម %2$d។"
 
 #: includes/demo/class-sbek-demo-importer.php:314
-msgid ""
-"Demo content removed. Site options such as language and permalinks were left "
-"as they are."
+msgid "Demo content removed. Site options such as language and permalinks were left as they are."
 msgstr "បានលុបមាតិកាគំរូ។ ការកំណត់គេហទំព័រដូចជាភាសា និងតំណអចិន្ត្រៃយ៍ នៅដដែល។"
 
 #: includes/demo/class-sbek-demo-importer.php:510
-msgid ""
-"The Khmer core language pack could not be downloaded; theme texts are still "
-"translated."
-msgstr ""
-"មិនអាចទាញយកកញ្ចប់ភាសាខ្មែររបស់ WordPress បានទេ ប៉ុន្តែអត្ថបទរបស់ស្បែកនៅតែត្រូវបានបកប្រែ។"
+msgid "The Khmer core language pack could not be downloaded; theme texts are still translated."
+msgstr "មិនអាចទាញយកកញ្ចប់ភាសាខ្មែររបស់ WordPress បានទេ ប៉ុន្តែអត្ថបទរបស់ស្បែកនៅតែត្រូវបានបកប្រែ។"
 
 #: includes/frontend/article.php:50
 msgid "Watch the video"
@@ -789,7 +698,8 @@ msgstr "បានចម្លងតំណ"
 msgid "Copy link"
 msgstr "ចម្លងតំណ"
 
-#: includes/frontend/newsletter.php:42 includes/frontend/newsletter.php:44
+#: includes/frontend/newsletter.php:42
+#: includes/frontend/newsletter.php:44
 msgid "Subscribers"
 msgstr "អ្នកជាវព័ត៌មាន"
 
@@ -826,9 +736,7 @@ msgstr "បញ្ជាក់ការជាវរបស់អ្នកទៅ %s
 #. translators: %s: site name.
 #: includes/frontend/newsletter.php:310
 #, php-format
-msgid ""
-"Someone (hopefully you) asked to receive the top stories from %s at this "
-"address."
+msgid "Someone (hopefully you) asked to receive the top stories from %s at this address."
 msgstr "មាននរណាម្នាក់ (សង្ឃឹមថាជាអ្នក) បានស្នើសុំទទួលព័ត៌មានសំខាន់ៗពី %s តាមអាសយដ្ឋាននេះ។"
 
 #: includes/frontend/newsletter.php:311
@@ -836,9 +744,7 @@ msgid "To confirm, open this link:"
 msgstr "ដើម្បីបញ្ជាក់ សូមបើកតំណនេះ៖"
 
 #: includes/frontend/newsletter.php:312
-msgid ""
-"If you did not ask for this, ignore this email and you will not be "
-"subscribed."
+msgid "If you did not ask for this, ignore this email and you will not be subscribed."
 msgstr "ប្រសិនបើអ្នកមិនបានស្នើសុំទេ សូមមិនអើពើអ៊ីមែលនេះ ហើយអ្នកនឹងមិនត្រូវបានចុះឈ្មោះទេ។"
 
 #: includes/frontend/newsletter.php:313
@@ -846,9 +752,7 @@ msgid "To unsubscribe at any time:"
 msgstr "ដើម្បីឈប់ជាវនៅពេលណាក៏បាន៖"
 
 #: includes/frontend/newsletter.php:383
-msgid ""
-"Almost done! Check your inbox and click the link to confirm your "
-"subscription."
+msgid "Almost done! Check your inbox and click the link to confirm your subscription."
 msgstr "ជិតរួចរាល់ហើយ! សូមពិនិត្យប្រអប់សំបុត្ររបស់អ្នក ហើយចុចតំណ ដើម្បីបញ្ជាក់ការជាវ។"
 
 #: includes/frontend/newsletter.php:384
@@ -883,23 +787,25 @@ msgstr "សូមអភ័យទោស មិនអាចដំណើរកា�
 msgid "Status"
 msgstr "ស្ថានភាព"
 
-#: includes/frontend/newsletter.php:494 includes/i18n.php:289
-#: includes/i18n.php:731
+#: includes/frontend/newsletter.php:494
+#: includes/i18n.php:285
+#: includes/i18n.php:752
 msgid "Language"
 msgstr "ភាសា"
 
-#: includes/i18n.php:288 includes/i18n.php:290
+#: includes/i18n.php:284
+#: includes/i18n.php:286
 msgid "Languages"
 msgstr "ភាសា"
 
 #. translators: %s: language name, e.g. "English".
-#: includes/i18n.php:700
+#: includes/i18n.php:721
 #, php-format
 msgid "Primary menu (%s)"
 msgstr "ម៉ឺនុយមេ (%s)"
 
 #. translators: %s: language name, e.g. "English".
-#: includes/i18n.php:702
+#: includes/i18n.php:723
 #, php-format
 msgid "Footer links (%s)"
 msgstr "តំណបាតទំព័រ (%s)"
@@ -925,24 +831,19 @@ msgid "Description (%s)"
 msgstr "ការពិពណ៌នា (%s)"
 
 #: includes/term-names.php:88
-msgid ""
-"Shown under the archive title on pages in that language. Leave empty to show "
-"no description there."
+msgid "Shown under the archive title on pages in that language. Leave empty to show no description there."
 msgstr "បង្ហាញនៅក្រោមចំណងជើងបណ្ណសារលើទំព័រភាសានោះ។ ទុកទទេ ដើម្បីមិនបង្ហាញការពិពណ៌នានៅទីនោះ។"
 
 #: sbek-companion.php:55
-msgid ""
-"Sbek Companion does nothing on its own: it adds features to the Sbek theme. "
-"Activate the Sbek theme, or deactivate this plugin."
-msgstr ""
-"Sbek Companion មិនធ្វើអ្វីដោយខ្លួនឯងទេ៖ វាបន្ថែមមុខងារទៅស្បែក Sbek ។ សូមបើកដំណើរការស្បែក "
-"Sbek ឬបិទកម្មវិធីជំនួយនេះ។"
+msgid "Sbek Companion does nothing on its own: it adds features to the Sbek theme. Activate the Sbek theme, or deactivate this plugin."
+msgstr "Sbek Companion មិនធ្វើអ្វីដោយខ្លួនឯងទេ៖ វាបន្ថែមមុខងារទៅស្បែក Sbek ។ សូមបើកដំណើរការស្បែក Sbek ឬបិទកម្មវិធីជំនួយនេះ។"
 
 #: templates/newsletter-form.php:14
 msgid "Get the top stories in your inbox."
 msgstr "ទទួលព័ត៌មានសំខាន់ៗតាមអ៊ីមែលរបស់អ្នក។"
 
-#: templates/newsletter-form.php:27 templates/newsletter-form.php:28
+#: templates/newsletter-form.php:27
+#: templates/newsletter-form.php:28
 msgid "Email address"
 msgstr "អាសយដ្ឋានអ៊ីមែល"
 
@@ -957,3 +858,7 @@ msgstr "យើងនឹងផ្ញើតំណបញ្ជាក់ទៅអ៊
 #: templates/newsletter-form.php:34
 msgid "Privacy Policy"
 msgstr "គោលការណ៍ភាពឯកជន"
+
+#: includes/admin/translation.php:74
+msgid "— Linked to a post you cannot edit —"
+msgstr "— ភ្ជាប់ទៅអត្ថបទដែលអ្នកមិនអាចកែសម្រួលបាន —"

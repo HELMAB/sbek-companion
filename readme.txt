@@ -4,7 +4,7 @@ Tags: khmer, bilingual, news, newsletter, share buttons
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,9 @@ The plugin connects to other services only in these cases:
 The newsletter stores each subscriber's email address, language, status and signup date on your site (in the *Subscribers* list), together with a one-way hash of the IP address the signup came from; the same hash is also kept for an hour to limit repeated signups. Nothing else is collected unless you enable analytics. The login lockout (on by default, under *Security*) stores a hash of the IP address for 15 minutes after a failed login.
 
 == Changelog ==
+
+= 1.0.3 - 2026-12-03 =
+* Translation box and its search only list posts the current user can edit, so other authors' private or draft titles are never shown.
 
 = 1.0.2 - 2026-11-26 =
 * Posts and pages written before the plugin was activated (no language yet) are shown as Khmer instead of disappearing from the front end.
